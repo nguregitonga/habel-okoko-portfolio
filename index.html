@@ -9,7 +9,7 @@
 <meta property="og:description" content="20+ years in strategy, operations and agribusiness. 200+ companies supported. 5,000+ farmers reached.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;0,8..60,800&display=swap" rel="stylesheet">
 <style>
 /* VOICE  occasion: an executive's personal site, confident and calm
    IDEA   a fresh-produce export consignment: field to packhouse to market, labels and crate tags
@@ -17,13 +17,13 @@
    COLOUR deep leaf green field, white ground, rose-pink support (floriculture), sun yellow accent
    TYPE   Archivo 800 display + Source Sans 3 text
    LAYOUT hero: title band across top, scene full-bleed beneath with figures riding on it; phone stacks title, scene, figures */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#08140f);--ink:light-dark(#0c1f17,#e9f2ec);--soft:light-dark(#4a5d54,#a9bdb2);--leaf:light-dark(#0f4a33,#0f4a33);--leaf2:light-dark(#1d7a4f,#2f9e68);--rose:light-dark(#d9416b,#f0668d);--sun:#f4b731;--disp:Archivo,"Helvetica Neue",Arial,system-ui,sans-serif;--tint:light-dark(#eef6f0,#10241b);--line:light-dark(#d5e4da,#22392d)}
+:root{color-scheme:light dark;--bg:light-dark(#fdfcf9,#14181f);--ink:light-dark(#1b1f27,#e8e6e1);--soft:light-dark(#5a5f68,#aab0ba);--leaf:light-dark(#1f2f4d,#1f2f4d);--leaf2:light-dark(#2d4a7a,#8fa6cc);--rose:light-dark(#7a1f2b,#d08a94);--sun:#c9a24f;--disp:"Source Serif 4",Georgia,"Times New Roman",serif;--tint:light-dark(#f3f1ec,#1b2029);--line:light-dark(#d9d5cc,#2c323d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--disp);line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h2{font-size:clamp(30px,4vw,42px);font-weight:700}
 h3{font-size:20px;font-weight:600}
 p{margin:0 0 .8em;max-width:68ch}
 a{color:inherit}
@@ -31,6 +31,7 @@ a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto}
 .lede{color:var(--soft);font-size:18px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.scene{display:none!important}.card svg{display:none}.hero h1{font-weight:700}.crate,.job,.card,.stat{box-shadow:none!important}
 </style>
 </head>
 <body>
@@ -49,7 +50,7 @@ a{color:inherit}
 <nav class="nav"><div class="wrap">
   <a class="mark" href="#top"><span class="mono">HO</span>Habel Okoko</a>
   <div class="links">
-    <a href="#about">Profile</a><a href="#career">Career</a><a href="#achievements">Achievements</a><a href="#standards">Standards</a><a href="#services">Services</a><a href="#education">Education</a><a class="cta" href="#contact">Contact</a>
+    <a href="#about">Profile</a><a href="#career">Experience</a><a href="#achievements">Accomplishments</a><a href="#standards">Standards</a><a href="#services">Expertise</a><a href="#education">Education</a><a class="cta" href="#contact">Contact</a>
   </div>
 </div></nav>
 
@@ -86,34 +87,6 @@ a{color:inherit}
       <div class="btns"><a class="btn sun" href="#contact">Get in touch</a><a class="btn ghost" href="#career">View career</a></div>
     </div>
   </div>
-  <svg class="scene" viewBox="0 0 1600 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f4a33"/><stop offset="1" stop-color="#1c6b47"/></linearGradient>
-      <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f9e68"/><stop offset="1" stop-color="#1d7a4f"/></linearGradient>
-      <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4cb87d"/><stop offset="1" stop-color="#2a8a59"/></linearGradient>
-      <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f7ef"/><stop offset="1" stop-color="#b9dcc8"/></linearGradient>
-      <g id="rose"><path d="M0 0 C-3 -40 3 -80 0 -120" stroke="#1b5e3c" stroke-width="5" fill="none"/><path d="M0 -60 c18 -10 30 -4 34 4 c-14 6 -26 6 -34 -4z" fill="#2f9e68"/><path d="M0 -90 c-18 -8 -28 -2 -32 6 c14 4 24 4 32 -6z" fill="#2a8a59"/><ellipse cx="0" cy="-130" rx="17" ry="20" fill="#d9416b"/><path d="M-17 -132 c6 -16 28 -16 34 0 c-10 -6 -24 -6 -34 0z" fill="#f0668d"/><path d="M-8 -142 c4 -8 12 -8 16 0" stroke="#a82a4f" stroke-width="3" fill="none"/></g>
-      <g id="sprout"><path d="M0 0 v-14" stroke="#0f4a33" stroke-width="3"/><ellipse cx="-6" cy="-15" rx="7" ry="4" fill="#0f4a33" transform="rotate(-25 -6 -15)"/><ellipse cx="6" cy="-17" rx="7" ry="4" fill="#0f4a33" transform="rotate(25 6 -17)"/></g>
-    </defs>
-    <rect width="1600" height="380" fill="url(#sky)"/>
-    <circle cx="1310" cy="120" r="70" fill="#f4b731"/><circle cx="1310" cy="120" r="96" fill="#f4b731" opacity=".18"/>
-    <path d="M0 220 C260 150 520 180 800 200 S1300 140 1600 190 V380 H0z" fill="#1b6644" opacity=".8"/>
-    <g transform="translate(1040 150)">
-      <path d="M0 60 V20 Q90 -30 180 20 V60z" fill="url(#gl)"/><path d="M0 60 V20 Q90 -30 180 20" fill="none" stroke="#8fc3a6" stroke-width="3"/>
-      <path d="M45 60 V4 M90 60 V-5 M135 60 V4" stroke="#8fc3a6" stroke-width="2"/><rect x="0" y="58" width="180" height="4" fill="#0f4a33" opacity=".5"/>
-      <path d="M200 60 V26 Q260 -8 320 26 V60z" fill="url(#gl)" opacity=".85"/><path d="M230 60 V12 M260 60 V8 M290 60 V12" stroke="#8fc3a6" stroke-width="2"/>
-    </g>
-    <path d="M0 260 C300 200 700 230 1000 240 S1450 210 1600 230 V380 H0z" fill="url(#h1)"/>
-    <g id="rows" stroke="#155c3d" stroke-width="5" fill="none" opacity=".55"></g>
-    <path d="M0 320 C380 280 820 300 1200 310 S1500 300 1600 305 V380 H0z" fill="url(#h2)"/>
-    <g id="sprouts"></g>
-    <g transform="translate(150 380)"><use href="#rose"/><use href="#rose" x="40" y="10" transform="scale(.9)"/><use href="#rose" x="-38" y="16" transform="scale(.82)"/></g>
-    <g transform="translate(330 360)">
-      <rect x="0" y="-46" width="110" height="46" rx="4" fill="#c98a3d"/><rect x="0" y="-46" width="110" height="10" fill="#e0a65a"/><path d="M8 -30 h94 M8 -16 h94" stroke="#a46a26" stroke-width="3"/>
-      <rect x="22" y="-38" width="66" height="20" rx="3" fill="#fff"/><path d="M30 -28 h50" stroke="#d9416b" stroke-width="4"/>
-      <rect x="118" y="-34" width="80" height="34" rx="4" fill="#b67830"/><path d="M124 -18 h68" stroke="#93591d" stroke-width="3"/>
-    </g>
-  </svg>
   <div class="stats">
     <div class="stat"><b>20+ yrs</b><span>strategy, operations and agribusiness leadership</span></div>
     <div class="stat"><b>200+</b><span>companies supported in the last three years</span></div>
@@ -134,7 +107,7 @@ a{color:inherit}
 </style>
 <section class="band" id="about"><div class="wrap about">
   <div>
-    <h2>Strategy that reaches the field</h2>
+    <h2>Profile</h2>
     <p>Strategic management, business operations and agribusiness professional with over 20 years of progressive experience across enterprise management, commercial agriculture, horticultural exports, business development, programme coordination and organisational capacity development.</p>
     <p>I bring an entrepreneurial, commercially grounded view to growth: identifying opportunities, strengthening business processes, aligning people and resources, and building the partnerships that open market access.</p>
     <p>Through Fresh Agriculture Consultancy, I have supported more than 200 companies in the most recent three years with training, management-system development, implementation support, compliance improvement and audit readiness across agricultural production, food processing and fresh-produce supply chains.</p>
@@ -159,7 +132,7 @@ a{color:inherit}
 @media(max-width:900px){.ach{grid-template-columns:minmax(0,1fr)}.ach>div{padding:18px 0!important;border-right:0!important}}
 </style>
 <section class="band" id="achievements" style="padding-top:0"><div class="wrap">
-  <h2>Selected achievements</h2>
+  <h2>Selected accomplishments</h2>
   <div class="ach">
     <div><b>200+ companies</b><h3>Standards capacity at scale</h3><p>Training, implementation guidance, system improvement and audit readiness in the last three years, across international, customer and sector standards.</p></div>
     <div><b>KES 100M + 180M</b><h3>Agricultural investments</h3><p>Strategic planning and implementation oversight for two agricultural investment initiatives, aligned with enterprise and development priorities.</p></div>
@@ -186,8 +159,8 @@ a{color:inherit}
 @media(max-width:640px){.frow,.axis{grid-template-columns:minmax(0,1fr)}.frow{gap:4px}.axis>span{display:none}}
 </style>
 <section class="band career" id="career"><div class="wrap">
-  <h2>Three decades, field to boardroom</h2>
-  <p class="lede">Each row is a role, drawn to scale from 1996 to today. Current roles are in rose.</p>
+  <h2>Career chronology</h2>
+  <p class="lede">Each row is a role, drawn to scale from 1996 to 2026. Current roles are highlighted.</p>
   <div class="field" id="field"></div>
   <div class="key"><span><i style="background:var(--rose)"></i>Current</span><span><i style="background:var(--leaf2)"></i>Previous</span></div>
 </div></section>
@@ -223,10 +196,10 @@ a{color:inherit}
 .note{font-size:14px;color:#bfe0cc;margin-top:22px}
 </style>
 <section class="band std" id="standards"><div class="wrap">
-  <h2>Standards I train and implement</h2>
+  <h2>Standards training and implementation</h2>
   <p class="lede">Training, consultancy and implementation support across twelve farm, flower, food-safety, quality and ethical standards, plus customer-specific programmes.</p>
   <div class="crates" id="crates"></div>
-  <h3 style="margin-top:40px;color:#fff">How an implementation runs</h3>
+  <h3 style="margin-top:40px;color:#fff">Implementation methodology</h3>
   <div class="steps" id="steps"></div>
   <p class="note">ISO 9001 was revised in 2026: ISO published the new edition on 16 September 2026, with a transition period for organisations certified to ISO 9001:2015. Certification decisions remain with the relevant independent certification or assurance bodies.</p>
 </div></section>
@@ -245,8 +218,8 @@ a{color:inherit}
 @media(max-width:600px){.svc,.eng{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="services"><div class="wrap">
-  <h2>Where I add value</h2>
-  <p class="lede">Seven areas of leadership and management depth, built over two decades in enterprise management, agribusiness and consultancy.</p>
+  <h2>Areas of expertise</h2>
+  <p class="lede">Seven areas of leadership and management expertise, developed over two decades in enterprise management, agribusiness and consultancy.</p>
   <div class="svc" id="svc"></div>
   <h3 style="margin-top:44px">Core strengths</h3>
   <ul class="firms" style="margin-top:14px"><li>Strategic thinking and planning</li><li>Business and commercial awareness</li><li>Entrepreneurship and opportunity development</li><li>Implementation oversight</li><li>Programme and project coordination</li><li>Budget and resource monitoring</li><li>Organisational systems development</li><li>Training and facilitation</li><li>Institutional capacity building</li><li>Stakeholder and partnership engagement</li><li>Agribusiness value-chain development</li><li>Operational problem-solving</li></ul>
@@ -266,7 +239,7 @@ a{color:inherit}
 @media(max-width:820px){.edgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band edu" id="education"><div class="wrap">
-  <h2>Education and development</h2>
+  <h2>Education and professional development</h2>
   <div class="edgrid">
     <div>
       <div class="deg"><div class="y">2022–2026</div><div><b>Master of Business Administration, Specialisation in Project Management</b><span>St. Paul's University · Graduated and awarded</span></div></div>
@@ -295,11 +268,11 @@ a{color:inherit}
 @media(max-width:820px){.roles{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="roles"><div class="wrap">
-  <h2>Open to the next challenge</h2>
+  <h2>Appointments and availability</h2>
   <div class="roles">
-    <div><h3>Target roles</h3><ul><li>Senior Management and Director-level roles</li><li>Head of Operations</li><li>Head of Business and Administration</li><li>Strategy and Business Planning</li><li>Programme and Project Leadership</li><li>Organisational Development</li><li>Enterprise and Value-chain Development</li><li>Training and Capacity Development</li><li>Management Systems and Compliance Leadership</li><li>Senior agricultural development or food-security leadership</li></ul></div>
-    <div><h3>Sectors</h3><ul><li>Private-sector industries</li><li>NGOs and international development organisations</li><li>County and national government</li><li>Food production and processing</li><li>Export supply chains</li><li>Training institutions and universities</li></ul></div>
-    <div><h3>Availability</h3><ul><li>Kenya</li><li>East Africa</li><li>Africa</li><li>International markets</li></ul><p style="margin-top:14px;color:var(--soft);font-size:16px">Referees available on request.</p></div>
+    <div><h3>Roles sought</h3><ul><li>Senior Management and Director-level roles</li><li>Head of Operations</li><li>Head of Business and Administration</li><li>Strategy and Business Planning</li><li>Programme and Project Leadership</li><li>Organisational Development</li><li>Enterprise and Value-chain Development</li><li>Training and Capacity Development</li><li>Management Systems and Compliance Leadership</li><li>Senior agricultural development or food-security leadership</li></ul></div>
+    <div><h3>Sectors of interest</h3><ul><li>Private-sector industries</li><li>NGOs and international development organisations</li><li>County and national government</li><li>Food production and processing</li><li>Export supply chains</li><li>Training institutions and universities</li></ul></div>
+    <div><h3>Geographic availability</h3><ul><li>Kenya</li><li>East Africa</li><li>Africa</li><li>International markets</li></ul><p style="margin-top:14px;color:var(--soft);font-size:16px">Referees available on request.</p></div>
   </div>
 </div></section>
 
@@ -321,8 +294,8 @@ a{color:inherit}
 </style>
 <section class="band contact" id="contact"><div class="wrap cgrid">
   <div>
-    <h2>Let's grow something that lasts</h2>
-    <p>For senior leadership roles, business and strategy advisory, standards implementation or training programmes, reach out directly.</p>
+    <h2>Contact</h2>
+    <p>For appointments, advisory work, standards implementation and training programmes, please get in touch.</p>
   </div>
   <div class="clist">
     <div class="cl"><div><small>Mobile</small><a href="tel:+254721352110">+254 721 352 110</a></div><button class="copy" data-v="+254 721 352 110">Copy</button></div>
@@ -375,11 +348,11 @@ document.getElementById("jobs").innerHTML=jobs.map(j=>{
  return `<article class="job">${head}<ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></article>`}).join("");
 
 const crates=[
- ["Farm and flower assurance","#2f9e68",["GlobalG.A.P. IFA","GRASP","SPRING","Kenya Flower Council (KFC)"]],
- ["Food safety","#d9416b",["BRCGS Food Safety","HACCP","ISO 22000"]],
- ["Quality management","#2f6fd6",["QMS","ISO 9001"]],
- ["Customer requirements","#e08a1e",["Customer-specific programmes","Customer audits","Supplier assurance"]],
- ["Social and sustainability","#7a5bc7",["SMETA","Fair for Life","Rainforest Alliance"]]];
+ ["Farm and flower assurance","#1f2f4d",["GlobalG.A.P. IFA","GRASP","SPRING","Kenya Flower Council (KFC)"]],
+ ["Food safety","#7a1f2b",["BRCGS Food Safety","HACCP","ISO 22000"]],
+ ["Quality management","#2d4a7a",["QMS","ISO 9001"]],
+ ["Customer requirements","#8a6d2b",["Customer-specific programmes","Customer audits","Supplier assurance"]],
+ ["Social and sustainability","#5b6472",["SMETA","Fair for Life","Rainforest Alliance"]]];
 document.getElementById("crates").innerHTML=crates.map(c=>`<div class="crate" style="--c:${c[1]}"><h3>${c[0]}</h3>${c[2].map(t=>`<span class="tag">${t}</span>`).join("")}</div>`).join("");
 const steps=[["Interpret","Read the standard against the operation"],["Gap assessment","Find what is missing and why"],["Action plan","Owners, dates and resources"],["Build systems","Procedures, records and controls"],["Train staff","Competence at every level"],["Monitor","Internal checks and CAPA"],["Audit ready","Confident on audit day"]];
 document.getElementById("steps").innerHTML=steps.map(s=>`<div class="step"><b>${s[0]}</b>${s[1]}</div>`).join("");
